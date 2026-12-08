@@ -145,7 +145,3 @@ you.
 - [Open-Meteo](https://open-meteo.com/) — forecast and geocoding APIs
 - [wttr.in](https://github.com/chubin/wttr.in) — inspiration for the ASCII
   weather icons
-
-## License
-
-No license file is present yet. All rights belong to the author.
